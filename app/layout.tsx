@@ -7,7 +7,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       
       <body className="min-h-full flex flex-col">
       <div className="grid grid-cols-2 bg-gray-300">
-    <div className="text-blue-900 p-4 m-3 text-2xl font-bold">
+    <div className="text-blue-900 p-4 m-3 text-2xl font-bold cursor-pointer">
        TECHAGENCY
     </div>
     <div >
