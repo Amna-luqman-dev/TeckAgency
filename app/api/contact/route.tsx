@@ -17,7 +17,7 @@ export async function POST(request: Request) {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
       return NextResponse.json(
-        { error: "smoething wrong ,try again" },
+        { error: "something wrong ,try again" },
         { status: 400 }
       );
     }
